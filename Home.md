@@ -1,1 +1,10 @@
-Welcome to the 'CB_Collector' wiki! Please feel free to modify these pages to help keep 'Collector' up-to-date!
+Welcome to the CB_Collector wiki! Please feel free to modify these pages to help keep 'Collector' up-to-date!
+
+* Name: Collector
+* Author: LETARTARE
+* Purpose:  Plugin to translate applications (wxWidgets) with ‘Code::Blocks’
+* Version: 1.6.0; State: release
+* Last update: 21. mai. 2022
+* Forum thread for discussion: [https://forums.codeblocks.org/index.php/topic,24978.msg170230/topicseen.html#msg170230]]
+* Link for download: [[https://github.com/LETARTARE/CB_Collector.git]]
+* Notes: Please have a look in the forum before using this plugin. Any support is welcome.
