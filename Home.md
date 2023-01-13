@@ -31,7 +31,7 @@ Welcome to the CB_Collector wiki! Please feel free to modify these pages to help
 
 6- Translator 'Poedit'
 
-![Menu](https://github.com/LETARTARE/CB_Collector/blob/Images178/collector_poedit.png  "Poedit")
+![Menu](https://github.com/LETARTARE/CB_Collector/blob/Images178/collector_poedit_fr.png  "Poedit")
 
 7- Editors
 
