@@ -8,3 +8,7 @@ Welcome to the CB_Collector wiki! Please feel free to modify these pages to help
 * Forum thread for discussion: [[https://forums.codeblocks.org/index.php/topic,24978.msg170230/topicseen.html#msg170230]]
 * Link for download: [[https://github.com/LETARTARE/CB_Collector.git]]
 * Notes: Please have a look in the forum before using this plugin. Any support is welcome.
+
+Menu List Project
+
+![Menu](https://github.com/LETARTARE/CB_Collector/blob/Images178/collector_beginList.png  "MenuListProject")
