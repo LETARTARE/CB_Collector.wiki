@@ -29,7 +29,7 @@ Welcome to the CB_Collector wiki! Please feel free to modify these pages to help
 
 ![Menu](https://github.com/LETARTARE/CB_Collector/blob/Images178/collector_endExtract.png  "EndExtractProject")
 
-6- Translator 'Poedit'
+6- Translator 'Poedit' for french
 
 ![Menu](https://github.com/LETARTARE/CB_Collector/blob/Images178/collector_poedit_fr.png  "Poedit")
 
